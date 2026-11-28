@@ -80,13 +80,13 @@ export default function About() {
             <p className="about-text">
               Al jaren koesterde Abdulla één grote droom: <strong>een eigen salon</strong> — een plek
               waar hij volledig op zijn eigen manier kan werken, waar elke klant persoonlijk wordt
-              ontvangen en waar kwaliteit altijd centraal staat. Die droom wordt nu werkelijkheid.
+              ontvangen en waar kwaliteit altijd centraal staat. Die droom is werkelijkheid geworden.
             </p>
 
-            <p className="about-text about-text--opening">
-              Op <strong>12 juni 2026</strong> opent Haven Salon officieel haar deuren in het
-              gezellige hart van Volendam. Wil je er zeker van zijn dat jij er bij bent? Plan
-              alvast een afspraak — dat kan nu al!
+            <p className="about-text">
+              Haven Salon opende op <strong>12 juni 2026</strong> officieel haar deuren in het
+              gezellige hart van Volendam. Sindsdien ben je er van harte welkom — maak eenvoudig
+              een afspraak en ervaar het zelf.
             </p>
 
             <div className="about-highlights">
